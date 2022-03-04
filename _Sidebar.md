@@ -1,0 +1,1 @@
+[Sbírání pole](https://github.com/PoodyCZ/DorchScripts/wiki/Pole)
