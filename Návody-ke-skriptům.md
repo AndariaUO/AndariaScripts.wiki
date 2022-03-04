@@ -1,3 +1,7 @@
+# HorseFeeder
+Krmič koní, využívá seno na zemi nebo v batohu postavy. Vodu napájí ze žlabů nebo sudu.
+
+
 # Sbírání pole
 Makro má dva režimy, známé pole a obyčejné sbírání.
 
