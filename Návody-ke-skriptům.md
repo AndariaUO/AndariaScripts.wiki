@@ -17,3 +17,7 @@ Koleje s názvem _Pamet_ se používají pro rozpoznání pole.
 
 Do těchto kolejí zapíšu jednu souřadnici, nejčastěji hned za brankou pole, a do poznámku napíšu **název kolejí**, které se mají na tomto poli použít, viz obrázek
 ![image](https://user-images.githubusercontent.com/17796499/156773037-7cab5aee-be43-44ca-af33-342aae5db250.png)
+
+# RailEditor
+Nástroj pro editování kolejí pro makra.
+Kód zkopírujte jako normální makro, výchozí umístění pro soubory XAML je složka _\Data\Plugins\ClassicAssist\WPF_, ale můžete je dát kamkoliv, stačí ve skriptu změnit cestu.
