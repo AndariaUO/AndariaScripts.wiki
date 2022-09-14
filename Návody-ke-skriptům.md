@@ -21,3 +21,14 @@ Do těchto kolejí zapíšu jednu souřadnici, nejčastěji hned za brankou pole
 # RailEditor
 Nástroj pro editování kolejí pro makra.
 Kód zkopírujte jako normální makro, výchozí umístění pro soubory XAML je složka _\Data\Plugins\ClassicAssist\WPF_, ale můžete je dát kamkoliv, stačí ve skriptu změnit cestu.
+
+# Cooldown
+Gump pro zobrazení vlastních cooldownů
+
+![AndariaUO_Q2JFtiQ0pj](https://user-images.githubusercontent.com/17796499/190083719-d479d366-4d27-49a9-bbee-f49e72f1cd22.gif)
+
+Použití:
+
+Makro Cooldown musí být nastaveno na _Spustit na pozadí_
+
+Zavolání funkce AddCooldown("Drtivák", 20)
