@@ -1,3 +1,25 @@
+# Autoloot
+Autoloot slouží k automatickému loocení mrtvol.
+Všechno se skript učí za pochodu, není třeba nic nastavovat.
+Pokud je v mrtvole předmět, který preset ještě nezná, zeptá se, zda ho sbírat. V případě oblečení a kůží se ptá, zda je stříhat.
+Poté už si předmět v presetu pamatuje a není třeba znovu dotazovat.
+
+### Vlastnosti
+* Umožňuje ukládat různé presety
+* Ignoruje hráčské mrtvoly
+* Kuchá mrtvoly které nejsou lidské
+* Stříhá oblečení ze zbojníků na bandáže
+* Stříhá kůže
+
+### První spuštění
+Založit nový preset, např _Dungeon_, nebo _Sběr kůží_
+A to je vše.
+
+### Autoloot Container
+Součástí je i skript Autoloot Container který slouží k lootování pokladů
+Je třeba založit separátní makro a doporučuji udělat hotkey. Poté stačí spustit a targetnout pokladnici a o vše se postará hlavní skript Autolootu.
+**Je potřeba dodržet správné pojmenování skriptu Autoloot případně změnit jeho jméno ve skriptu containeru**
+
 # HorseFeeder
 Krmič koní, využívá seno na zemi nebo v batohu postavy. Vodu napájí ze žlabů nebo sudu.
 
